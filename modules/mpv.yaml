@@ -262,8 +262,8 @@ modules:
     sources:
       - type: archive
         archive-type: tar
-        url: https://api.github.com/repos/ImageMagick/ImageMagick/tarball/7.1.2-36
-        sha256: ebbffeefd0fd1e5b4329e407ed84c23a6fa6ddddde38a3a21f1ddd6e61499988
+        url: https://api.github.com/repos/ImageMagick/ImageMagick/tarball/7.1.2-37
+        sha256: 85cf502baf1db6da7d92ebb1bffa7367cae92288ad2a4cacc15b850dd382c6ca
         x-checker-data:
           type: github
           repo: ImageMagick/ImageMagick
@@ -384,8 +384,8 @@ modules:
         sources:
           - type: archive
             archive-type: tar
-            url: https://api.github.com/repos/vcrhonek/hwdata/tarball/v0.413
-            sha256: 772e07c9a2f889e7c6e244a788444c93f02256839bf3d1966e81383fffcebbaa
+            url: https://api.github.com/repos/vcrhonek/hwdata/tarball/v0.414
+            sha256: 9e0f07fdc6c10582664eed4f924ad534b3ac7bdf172a70307b8a50b006e0bc74
             x-checker-data:
               type: github
               repo: vcrhonek/hwdata
